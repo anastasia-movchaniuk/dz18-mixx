@@ -1,0 +1,19 @@
+cd ~
+cd Repos
+
+mkdir Fish_GIT
+cd Fish_GIT/
+
+git init
+
+git add sudo\ meme.jpeg
+
+git commit -m "add meme"
+
+git branch -M main
+
+git remote add origin git@github.com:anastasia-movchaniuk/git_intro.git
+
+git push -u origin main
+
+

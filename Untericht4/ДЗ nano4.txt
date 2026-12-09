@@ -1,0 +1,13 @@
+touch xxx.txt
+
+date >> xxx.txt
+
+history 3 >> xxx.txt
+
+grep "cron" /etc/passwd >> xxx.txt
+grep "daemon" /etc/passwd >> xxx.txt
+
+grep "root" /etc/group | wc -l >> xxx.txt
+
+nano xxx.txt
+

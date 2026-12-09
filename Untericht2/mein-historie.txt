@@ -1,0 +1,23 @@
+
+
+  268  cd /home 
+  269  sudo mkdir animals
+  270  sudo chown tontenga:tontenga animals 
+  271  cd animals
+  272  mkdir dogs
+  273  mkdir cats
+  274  mkdir fish
+  275  touch dogs/pluto
+  276  touch cats/garfield
+  277  touch /tmp/adam
+  278  sudo mkdir /home/humans
+  279  sudo chown tontenga:tontenga /home/humans
+  280  mv /tmp/adam /home/humans
+  281  touch /tmp/evA
+  282  sudo mv /tmp/evA /opt/evA
+  283  sudo mv /opt/evA /home/humans
+  284  ls /home/humans
+  285  > ~/mein-historie.txt
+  286  sudo mv /tmp/evA /opt/eve
+  287  history > ~/mein-historie/txt
+  288  history > ~/mein-historie.txt

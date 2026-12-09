@@ -1,0 +1,17 @@
+Файл.система                   Размер Использовано  Дост Использовано% Cмонтировано в
+tmpfs                            1,2G         1,8M  1,2G            1% /run
+efivarfs                          60K          16K   40K           28% /sys/firmware/efi/efivars
+#!/bin/bash
+
+echo "$PWD"
+    1  nano /tmp/file.txt
+    2  df -h | head -n 3 > /tmp/file.txt
+    3  chmod g+wx /tmp/file.txt 
+    4  chmod o-rwx /tmp/file.txt 
+    5  touch /tmp/myfirstbashscript.sh
+    6  chmod +x /tmp/myfirstbashscript.sh
+    7  export USER=Настя
+    8  nano /tmp/myfirstbashscript.sh
+    9  /tmp/myfirstbashscript.sh 
+   10  cat /tmp/myfirstbashscript.sh >> /tmp/file.txt
+   11  history >> /tmp/file.txt

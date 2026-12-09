@@ -1,0 +1,20 @@
+cd /opt/040926-ptm/Anastasiia_Movchaniuk/
+
+export ANASTASIA_VARIABLE=040926-ptm
+
+touch .process_management
+
+date >> .process_management
+
+echo "Welcome to Amażon server" >> .process_management
+
+free -h >> .process_management
+
+ps -U root --no-headers | wc -l >> .process_management
+
+sshpid=$(pgrep -f "/usr/sbin/sshd -D")
+sshppid=$(ps -p $sshpid -o ppid=)
+
+echo "PID $sshpid PPID $sshppid" >> .process_management
+
+

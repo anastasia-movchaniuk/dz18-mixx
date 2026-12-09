@@ -1,0 +1,7 @@
+Start
+Чт 15 окт 2026 21:20:13 CEST
+sys
+tmp
+usr
+var
+
