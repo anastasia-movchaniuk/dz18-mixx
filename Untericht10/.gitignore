@@ -1,0 +1,14 @@
+build/
+*.pyc
+__cache__
+*.user*
+
+.idea/*
+.idea/
+out/
+debug/
+
+Thumbs.db*
+desktop.ini
+.DS_Store
+*.log
